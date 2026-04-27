@@ -1,0 +1,21 @@
+@use 'variaveis' as *;
+
+// Mixin para Flexbox Centralizado
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// Mixin para Responsividade (Breakpoints)
+@mixin tablet {
+    @media (max-width: 768px) { @content; }
+}
+
+// Mixin para Estilo de Card
+@mixin card-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    &:hover {
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+}

@@ -3,109 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agência Criativa Web | Design & Tecnologia</title>
-    <link rel="stylesheet" href="estilos.css">
+    <title>Agência Criativa Web | Design & Performance</title>
+    <!-- O caminho aponta para o CSS compilado pelo SASS -->
+    <link rel="stylesheet" href="css/estilos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <!-- Bloco Header -->
     <header class="header">
-        <div class="container nav-container">
-            <div class="logo">Agência<span>Criativa</span></div>
+        <div class="container header__container">
+            <div class="header__logo">Agência<span class="text--primary">Criativa</span></div>
             <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#depoimentos">Depoimentos</a></li>
-                    <li><a href="#contato">Contato</a></li>
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#sobre" class="nav__link">Sobre</a></li>
+                    <li class="nav__item"><a href="#servicos" class="nav__link">Serviços</a></li>
+                    <li class="nav__item"><a href="#contato" class="nav__link">Contato</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main>
-        <section id="home" class="hero">
-            <div class="container hero-content">
-                <h1>Transformamos ideias em <span>experiências digitais</span>.</h1>
-                <p>Design moderno, focado em resultados e totalmente responsivo para o seu negócio.</p>
-                <a href="#contato" class="btn">Solicitar Orçamento</a>
-            </div>
-        </section>
-
-        <section id="sobre" class="sobre container">
-            <h2>Sobre Nós</h2>
-            <div class="sobre-grid">
-                <div class="sobre-text">
-                    <p>A Agência Criativa Web nasceu da paixão por unir estética e funcionalidade. Nossa missão é elevar o posicionamento digital de marcas que buscam inovação.</p>
-                </div>
-                <div class="sobre-stats">
-                    <div class="stat-item"><strong>10+</strong> Anos de mercado</div>
-                    <div class="stat-item"><strong>500+</strong> Projetos entregues</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="servicos" class="servicos">
+        <!-- Bloco Hero -->
+        <section class="hero" id="home">
             <div class="container">
-                <h2>Nossos Serviços</h2>
-                <div class="servicos-grid">
-                    <div class="card">
-                        <h3>Design Gráfico</h3>
-                        <p>Identidade visual e materiais digitais de alto impacto.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Web Design</h3>
-                        <p>Sites modernos, rápidos e otimizados para conversão.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Branding</h3>
-                        <p>Posicionamento de marca e estratégia de comunicação.</p>
-                    </div>
-                    <div class="card">
-                        <h3>Marketing Digital</h3>
-                        <p>Gestão de tráfego e presença em redes sociais.</p>
-                    </div>
+                <h1 class="hero__title">Design que impulsiona seu <span class="text--primary">negócio digital</span>.</h1>
+                <p class="hero__description">Unimos tecnologia e criatividade para criar interfaces memoráveis e funcionais.</p>
+                <a href="#contato" class="btn btn--primary">Começar Projeto</a>
+            </div>
+        </section>
+
+        <!-- Bloco Sobre (Section Genérica + Modificadores) -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <h2 class="section__title">Sobre a Agência</h2>
+                <div class="sobre">
+                    <p>Somos especialistas em transformar visão em realidade digital. Nosso foco é a experiência do usuário e a performance técnica.</p>
                 </div>
             </div>
         </section>
 
-        <section id="depoimentos" class="depoimentos container">
-            <h2>O que dizem nossos clientes</h2>
-            <div class="depoimentos-flex">
-                <blockquote>
-                    "A entrega superou todas as expectativas. O site é rápido e lindo!"
-                    <cite>— Marina Silva, CEO da TechInova</cite>
-                </blockquote>
-                <blockquote>
-                    "Profissionais dedicados e com uma visão estética impecável."
-                    <cite>— Ricardo Almeida, Fundador da BioLuz</cite>
-                </blockquote>
+        <!-- Bloco Serviços (Grid) -->
+        <section class="section section--alt" id="servicos">
+            <div class="container">
+                <h2 class="section__title">Nossos Serviços</h2>
+                <div class="services-grid">
+                    <article class="card">
+                        <h3 class="card__title">Web Design</h3>
+                        <p class="card__text">Criação de layouts modernos e totalmente responsivos.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__title">Branding</h3>
+                        <p class="card__text">Desenvolvimento de marcas fortes e identidades visuais.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__title">SEO</h3>
+                        <p class="card__text">Otimização para motores de busca para atrair mais tráfego.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__title">E-commerce</h3>
+                        <p class="card__text">Lojas virtuais focadas em conversão e usabilidade.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="contato" class="contato container">
-            <h2>Contato</h2>
-            <div class="contato-wrapper">
-                <div class="contato-info">
-                    <p>📍 Av. Paulista, 1000 - São Paulo</p>
-                    <p>📞 (11) 9999-9999</p>
-                    <p>📧 contato@agenciacriativa.com</p>
+        <!-- Bloco Contato -->
+        <section class="section" id="contato">
+            <div class="container">
+                <h2 class="section__title">Fale Conosco</h2>
+                <div class="contact">
+                    <form class="contact__form">
+                        <!-- Classes utilitárias do bloco componentes -->
+                        <div class="form-group">
+                            <input type="text" class="form__input" placeholder="Nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form__input" placeholder="E-mail profissional" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form__textarea" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Enviar Mensagem</button>
+                    </form>
                 </div>
-                <form class="form-contato">
-                    <input type="text" placeholder="Seu Nome" required>
-                    <input type="email" placeholder="Seu E-mail" required>
-                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
-                    <button type="submit" class="btn">Enviar Mensagem</button>
-                </form>
             </div>
         </section>
     </main>
 
+    <!-- Bloco Footer -->
     <footer class="footer">
-        <p>&copy; 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+        <div class="container">
+            <p class="footer__copy">&copy; 2026 Agência Criativa Web. Feito com SASS e Metodologia BEM.</p>
+        </div>
     </footer>
 
 </body>

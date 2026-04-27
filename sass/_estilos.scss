@@ -1,0 +1,21 @@
+// O @use carrega o módulo. Usamos 'as *' para evitar prefixos nos estilos base.
+@use 'variaveis';
+@use 'mixins';
+@use 'base';
+@use 'layout';
+@use 'componentes';
+
+// Estilos específicos da página (opcional aqui ou em arquivos próprios)
+.hero {
+    height: 60vh;
+    @include mixins.flex-center;
+    flex-direction: column;
+    text-align: center;
+    background: linear-gradient(135deg, variaveis.$color-bg-alt 0%, #e0e7ff 100%);
+
+    &__title {
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: variaveis.$spacer;
+    }
+}
